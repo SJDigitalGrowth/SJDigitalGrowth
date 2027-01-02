@@ -1,18 +1,13 @@
 
-<!-- =========================================
-     PREMIUM GITHUB PROFILE
-     M. SADDIQUE | SJ DIGITAL GROWTH
-========================================== -->
-
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:6366F1,50:06B6D4,100:2DD4BF&height=190&section=header&text=M.%20SADDIQUE&fontSize=55&fontColor=ffffff&fontAlignY=42&desc=DEVELOPER%20%7C%20DESIGNER%20%7C%20CREATIVE%20TECHNOLOGIST&descSize=13&descAlignY=68&animation=fadeIn"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=240&text=M.%20SADDIQUE&fontSize=65&color=0:0F172A,50:2563EB,100:06B6D4&stroke=38BDF8&fontColor=FFFFFF&animation=fadeIn&desc=DEVELOPER%20%7C%20DESIGNER%20%7C%20DIGITAL%20CREATOR&descSize=16&descAlignY=70"/>
 
 <br/>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=500&size=19&duration=2800&pause=900&color=0891B2&center=true&vCenter=true&width=650&lines=Frontend+Web+Developer;Creative+Graphic+Designer;AI+Video+Creator;Digital+Solutions+Enthusiast;Founder+%40+SJ+Digital+Growth"/>
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=20&duration=2500&pause=900&color=0891B2&center=true&vCenter=true&width=700&lines=Frontend+Web+Developer;Creative+Graphic+Designer;AI+Video+Creator;Digital+Solutions+Specialist;Founder+of+SJ+Digital+Growth"/>
 
-<br/>
+<br/><br/>
 
 <a href="https://github.com/YOUR_USERNAME">
 <img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&style=flat-square&color=0891B2&label=PROFILE+VIEWS"/>
@@ -22,47 +17,45 @@
 
 ---
 
-## About Me
+<h2 align="center">ABOUT ME</h2>
 
-<img align="right" width="190" src="https://raw.githubusercontent.com/rajput2107/rajput2107/master/Assets/Developer.gif"/>
+<img align="right" width="200" src="https://raw.githubusercontent.com/rajput2107/rajput2107/master/Assets/Developer.gif"/>
 
-Hi! I'm **M. Saddique**, a creative developer and digital professional from Pakistan.
+I'm **M. Saddique**, a creative developer and digital professional from Pakistan.
 
-I combine technology and creativity to build modern websites, professional designs and engaging digital experiences.
+I work at the intersection of technology, creativity and business, creating modern digital experiences that help brands build a stronger online presence.
 
-- Developing responsive websites.
-- Creating modern digital designs.
-- Exploring AI-powered video production.
-- Building solutions for businesses.
-- Continuously learning and improving.
+- Frontend Web Development
+- Creative Graphic Designing
+- AI Video Production
+- Modern UI/UX Experiences
+- Digital Business Solutions
 
 <br clear="both"/>
 
 ---
 
-## SJ Digital Growth
+<h2 align="center">SJ DIGITAL GROWTH</h2>
 
 <div align="center">
 
-### ✦ SJ DIGITAL GROWTH
-
-**Turning Ideas Into Digital Success.**
+### Turning Ideas Into Digital Success.
 
 </div>
 
-SJ Digital Growth provides creative and professional digital solutions to help businesses establish their online presence and grow their brands.
+SJ Digital Growth is my digital solutions brand, helping businesses establish their online identity and grow through technology and creativity.
 
-| Our Services | |
-|:---|:---|
-| 💻 **Web Development** | Professional and responsive websites |
-| 🎨 **Graphic Designing** | Creative visuals and branding |
-| 🤖 **AI Video Production** | AI-powered promotional videos |
-| 📈 **Digital Marketing & Meta Ads** | Online advertising and promotion |
-| 🛍️ **Ecommerce Business** | Ecommerce website solutions |
+| Service | Expertise |
+|---|---|
+| Web Development | Modern professional websites |
+| Graphic Designing | Creative branding and graphics |
+| AI Video Production | Promotional AI videos |
+| Digital Marketing & Meta Ads | Business promotion and advertising |
+| Ecommerce Business | Online store solutions |
 
 ---
 
-## Technologies & Tools
+<h2 align="center">TECHNOLOGIES & TOOLS</h2>
 
 <div align="center">
 
@@ -70,83 +63,66 @@ SJ Digital Growth provides creative and professional digital solutions to help b
 
 </div>
 
-**Additional Expertise**
-
-- UI/UX Design
-- Responsive Web Design
-- AI Video Creation
-- Creative Branding
-- Digital Marketing
-- Ecommerce Solutions
-
----
-
-## Featured Projects
-
 <div align="center">
 
-<a href="https://github.com/YOUR_USERNAME?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE_MY_PROJECTS-0891B2?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+**Additional Expertise**
+
+UI/UX Design • Responsive Design • AI Video Creation • Branding • Digital Marketing • Ecommerce
 
 </div>
 
-Showcasing my work in web development, creative design and digital solutions.
-
-<!-- Add your actual project repository cards here -->
-
 ---
 
-## GitHub Statistics
+<h2 align="center">MY GITHUB STATISTICS</h2>
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=default&hide_border=true&title_color=0891B2&icon_color=0891B2&include_all_commits=true"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=transparent&hide_border=true&title_color=0891B2&icon_color=0891B2&include_all_commits=true"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=default&hide_border=true&title_color=0891B2"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=transparent&hide_border=true&title_color=0891B2"/>
 
 <br/><br/>
 
-<img width="65%" src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=default&hide_border=true&ring=0891B2&fire=0891B2&currStreakLabel=0891B2"/>
+<img width="65%" src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=transparent&hide_border=true&ring=0891B2&fire=0891B2&currStreakLabel=0891B2"/>
 
 </div>
 
 ---
 
-## Contribution Activity
+<h2 align="center">CONTRIBUTION ACTIVITY</h2>
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&bg_color=ffffff&color=334155&line=0891B2&point=06B6D4&area=true&hide_border=true&custom_title=My%20Contribution%20Journey"/>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&bg_color=ffffff&color=334155&line=0891B2&point=06B6D4&area=true&hide_border=true&custom_title=MY%20DEVELOPMENT%20JOURNEY"/>
 
 </div>
 
 ---
 
-## Contribution Snake
+<h2 align="center">CONTRIBUTION SNAKE</h2>
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake.svg" width="100%" alt="GitHub contribution snake"/>
+<img src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Animated GitHub contribution snake"/>
 
 </div>
 
 ---
 
-## Let's Connect
+<h2 align="center">LET'S CONNECT</h2>
 
 <div align="center">
 
 <a href="mailto:contactsadique2@gmail.com">
-<img src="https://img.shields.io/badge/Email-0891B2?style=for-the-badge&logo=gmail&logoColor=white"/>
+<img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
 <a href="https://wa.me/923188508615">
-<img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/>
+<img src="https://img.shields.io/badge/WhatsApp-Let's%20Talk-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/>
 </a>
 
 <a href="https://github.com/YOUR_USERNAME">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github"/>
 </a>
 
 <br/><br/>
@@ -157,16 +133,16 @@ Showcasing my work in web development, creative design and digital solutions.
 
 **Location:** Pakistan
 
-**Brand:** SJ Digital Growth
-
 </div>
 
 ---
 
 <div align="center">
 
-### Turning Ideas Into Digital Success.
+### CREATE. INNOVATE. BUILD. GROW.
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:6366F1,100:2DD4BF&height=110&section=footer"/>
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=500&size=16&duration=3000&pause=1000&color=0891B2&center=true&vCenter=true&width=500&lines=Turning+Ideas+Into+Digital+Success;Thanks+For+Visiting+My+Profile!"/>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:2563EB,100:0F172A&height=130&section=footer"/>
 
 </div>
