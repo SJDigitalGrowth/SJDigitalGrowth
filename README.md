@@ -146,3 +146,7 @@ UI/UX Design • Responsive Design • AI Video Creation • Branding • Digita
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:2563EB,100:0F172A&height=130&section=footer"/>
 
 </div>
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/SJDigitalGrowth/SJDigitalGrowth/output/github-contribution-grid-snake-dark.svg" width="100%" />
+</div>
