@@ -276,7 +276,7 @@ Let's create something professional together!
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D4FF,50:0875C9,100:050816&height=120&section=footer" width="100%" />
 
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00D9FF,50:075985,100:020617&height=150&section=footer&animation=fadeIn"/>
+
 <div align="center">
   <img src="https://raw.githubusercontent.com/SJDigitalGrowth/SJDigitalGrowth/output/github-contribution-grid-snake-dark.svg" width="100%" />
 </div>
