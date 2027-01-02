@@ -1,26 +1,24 @@
 
-<!-- =========================================================
+<!-- =====================================================
      SJ DIGITAL GROWTH
      PREMIUM ANIMATED GITHUB PROFILE
      Founder: M. Saddique
      Creativity x Technology x Digital Strategy
-========================================================== -->
+====================================================== -->
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,25:102C66,55:0759A8,80:00CFFF,100:713BFF&height=250&section=header&text=SJ%20DIGITAL%20GROWTH&fontSize=46&fontColor=FFFFFF&fontAlignY=37&desc=CREATIVITY%20%E2%9C%95%20TECHNOLOGY%20%E2%9C%95%20DIGITAL%20STRATEGY&descAlignY=60&descSize=15&animation=twinkling"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,20:102C66,50:0759A8,75:00CFFF,100:713BFF&height=260&section=header&text=SJ%20DIGITAL%20GROWTH&fontSize=46&fontColor=FFFFFF&fontAlignY=36&desc=CREATIVITY%20%E2%9C%95%20TECHNOLOGY%20%E2%9C%95%20DIGITAL%20GROWTH&descAlignY=59&descSize=15&animation=twinkling"/>
 
-<a href="https://msaddique.vercel.app/">
-<img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=24&duration=2500&pause=700&color=42D9FF&center=true&vCenter=true&width=800&lines=Welcome+to+SJ+Digital+Growth;We+Create+Digital+Experiences;Modern+Web+Development+Solutions;Creative+Graphic+Design+%26+Branding;AI+Video+%26+Digital+Advertising;Shopify+%26+E-commerce+Solutions;Let's+Grow+Your+Digital+Brand!" />
-</a>
+<img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=24&duration=2200&pause=700&color=42D9FF&center=true&vCenter=true&width=850&lines=Welcome+to+SJ+Digital+Growth;We+Create+Digital+Experiences;Modern+Web+Development+Solutions;Creative+Graphic+Design+%26+Branding;AI+Video+%26+Digital+Advertising;Shopify+%26+E-commerce+Solutions;Let's+Grow+Your+Digital+Brand!" alt="Animated introduction"/>
 
-<br><br>
+<br/>
 
 <img src="https://img.shields.io/badge/FOUNDER-M.%20SADDIQUE-10182B?style=for-the-badge&labelColor=10182B&color=1677FF"/>
 <img src="https://img.shields.io/badge/CREATIVE-TECHNOLOGY-10182B?style=for-the-badge&labelColor=10182B&color=00CFFF"/>
 <img src="https://img.shields.io/badge/DIGITAL-BRAND%20GROWTH-10182B?style=for-the-badge&labelColor=10182B&color=713BFF"/>
 
-<br><br>
+<br/><br/>
 
 <a href="https://msaddique.vercel.app/">
 <img src="https://img.shields.io/badge/EXPLORE%20PORTFOLIO-VISIT%20WEBSITE-42D9FF?style=for-the-badge&logo=vercel&logoColor=white"/>
@@ -30,7 +28,7 @@
 <img src="https://img.shields.io/badge/START%20A%20PROJECT-LET'S%20TALK-713BFF?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
-<br><br>
+<br/><br/>
 
 <img src="https://komarev.com/ghpvc/?username=SJDigitalGrowth&label=PROFILE%20VIEWS&color=00CFFF&style=for-the-badge"/>
 
@@ -46,7 +44,7 @@
 
 </div>
 
-**SJ Digital Growth** is a creative technology and digital growth agency focused on helping businesses establish a powerful online presence, build professional digital identities and create meaningful customer experiences.
+**SJ Digital Growth** is a creative technology and digital growth brand focused on helping businesses establish a powerful online presence, build professional digital identities and create meaningful customer experiences.
 
 We bring together creativity, technology and digital strategy to deliver modern solutions that help brands communicate, connect and grow.
 
@@ -62,7 +60,7 @@ Our approach combines professional design, functional development, innovative co
 
 ---
 
-## 👨‍💻 MEET THE FOUNDER
+# 👨‍💻 MEET THE FOUNDER
 
 <div align="center">
 
@@ -74,7 +72,7 @@ Our approach combines professional design, functional development, innovative co
 
 His work focuses on creating professional websites, developing visual brand identities, producing AI-powered advertising content and building e-commerce experiences.
 
-**Core Focus Areas**
+**CORE FOCUS AREAS**
 
 - Web Development & Digital Experiences
 - Graphic Design & Brand Identity
@@ -92,6 +90,12 @@ His work focuses on creating professional websites, developing visual brand iden
 ---
 
 # ⚡ OUR PROFESSIONAL SERVICES
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=19&pause=1000&color=42D9FF&center=true&vCenter=true&width=700&lines=Creative+Solutions+For+Modern+Businesses;Technology+That+Moves+Your+Business+Forward;Building+Brands+That+Stand+Out"/>
+
+</div>
 
 We provide creative and technical solutions designed to help businesses build, improve and grow their digital presence.
 
@@ -254,29 +258,47 @@ We help businesses develop a consistent digital presence through creative commun
 
 <div align="center">
 
-### FRONTEND DEVELOPMENT
-
-<img src="https://skillicons.dev/icons?i=html,css,js&theme=dark"/>
-
-### BACKEND DEVELOPMENT & DATABASE
-
-<img src="https://skillicons.dev/icons?i=php,mysql&theme=dark"/>
-
-### DEVELOPMENT ENVIRONMENT
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark"/>
-
-### GRAPHIC DESIGN & CREATIVE TOOLS
-
-<img src="https://skillicons.dev/icons?i=ps,ai,figma&theme=dark"/>
-
-### E-COMMERCE & DIGITAL PLATFORMS
-
-<img src="https://img.shields.io/badge/SHOPIFY-7AB55C?style=for-the-badge&logo=shopify&logoColor=white"/>
-<img src="https://img.shields.io/badge/META%20BUSINESS-0866FF?style=for-the-badge&logo=meta&logoColor=white"/>
-<img src="https://img.shields.io/badge/ADOBE%20CREATIVE-DA1F26?style=for-the-badge&logo=adobe&logoColor=white"/>
+<img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=20&pause=1000&color=42D9FF&center=true&vCenter=true&width=700&lines=Powered+By+Modern+Technologies;Creative+Tools+For+Professional+Results;Building+With+Innovation"/>
 
 </div>
+
+### 🌐 01. FRONTEND DEVELOPMENT
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=html,css,js,bootstrap,tailwind&theme=dark"/>
+</p>
+
+### ⚙️ 02. BACKEND DEVELOPMENT & DATABASE
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=php,mysql&theme=dark"/>
+</p>
+
+### 💻 03. DEVELOPMENT ENVIRONMENT
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=vscode,git,github&theme=dark"/>
+</p>
+
+### 🎨 04. GRAPHIC DESIGN & CREATIVE TOOLS
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=ps,ai,figma&theme=dark"/>
+</p>
+
+<p align="center">
+<img src="https://img.shields.io/badge/ADOBE%20PHOTOSHOP-001E36?style=for-the-badge&logo=adobephotoshop&logoColor=31A8FF"/>
+<img src="https://img.shields.io/badge/ADOBE%20ILLUSTRATOR-330000?style=for-the-badge&logo=adobeillustrator&logoColor=FF9A00"/>
+<img src="https://img.shields.io/badge/ADOBE%20INDESIGN-49021F?style=for-the-badge&logo=adobeindesign&logoColor=FF3366"/>
+</p>
+
+### 🛒 05. E-COMMERCE & DIGITAL PLATFORMS
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=shopify&theme=dark"/>
+<img src="https://img.shields.io/badge/META%20BUSINESS-0866FF?style=for-the-badge&logo=meta&logoColor=white"/>
+<img src="https://img.shields.io/badge/AI%20CREATIVE%20TOOLS-713BFF?style=for-the-badge&logo=openai&logoColor=white"/>
+</p>
 
 ---
 
@@ -284,7 +306,7 @@ We help businesses develop a consistent digital presence through creative commun
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:07101F,35:123B8A,70:0759A8,100:713BFF&height=110&text=IMAGINE%20%E2%80%A2%20DESIGN%20%E2%80%A2%20CREATE&fontSize=27&fontColor=FFFFFF&animation=twinkling"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:07101F,35:123B8A,70:0759A8,100:713BFF&height=115&text=IMAGINE%20%E2%80%A2%20DESIGN%20%E2%80%A2%20CREATE&fontSize=27&fontColor=FFFFFF&animation=twinkling"/>
 
 ### Creating Visual Experiences That Make Brands Stand Out
 
@@ -294,14 +316,14 @@ Our creative studio focuses on building professional visual communication for mo
 
 | CREATIVE SERVICE | PURPOSE |
 |---|---|
-| Logo Design | Build recognizable brand identities |
-| Branding | Create consistent brand experiences |
-| Social Media Design | Communicate with online audiences |
-| Advertising Creatives | Present products and promotions |
-| Flyers & Posters | Professional promotional materials |
-| YouTube Thumbnails | Attention-grabbing video graphics |
-| Business Banners | Establish professional visual presence |
-| Product Graphics | Present products creatively |
+| 🎯 Logo Design | Build recognizable brand identities |
+| 💎 Branding | Create consistent brand experiences |
+| 📱 Social Media Design | Communicate with online audiences |
+| 📢 Advertising Creatives | Present products and promotions |
+| 📰 Flyers & Posters | Professional promotional materials |
+| ▶️ YouTube Thumbnails | Attention-grabbing video graphics |
+| 🖼️ Business Banners | Establish professional visual presence |
+| 🛍️ Product Graphics | Present products creatively |
 
 ---
 
@@ -309,7 +331,7 @@ Our creative studio focuses on building professional visual communication for mo
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=20&duration=2400&pause=700&color=42D9FF&center=true&vCenter=true&width=700&lines=Ideas+Become+Visual+Stories;AI+Powered+Creative+Production;Modern+Product+Advertising;Cinematic+Promotional+Experiences"/>
+<img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=20&duration=2300&pause=700&color=42D9FF&center=true&vCenter=true&width=750&lines=Ideas+Become+Visual+Stories;AI+Powered+Creative+Production;Modern+Product+Advertising;Cinematic+Promotional+Experiences"/>
 
 </div>
 
@@ -351,11 +373,11 @@ We help businesses create and improve their e-commerce presence through modern s
 
 ---
 
-# 📊 OUR DIGITAL PROJECT WORKFLOW
+# ⚙️ OUR DIGITAL PROJECT WORKFLOW
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:07101F,50:123B8A,100:713BFF&height=95&text=DISCOVER%20%E2%86%92%20PLAN%20%E2%86%92%20CREATE%20%E2%86%92%20GROW&fontSize=22&fontColor=FFFFFF&animation=twinkling"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:07101F,50:123B8A,100:713BFF&height=105&text=DISCOVER%20%E2%86%92%20PLAN%20%E2%86%92%20CREATE%20%E2%86%92%20GROW&fontSize=22&fontColor=FFFFFF&animation=twinkling"/>
 
 </div>
 
@@ -363,38 +385,38 @@ We help businesses create and improve their e-commerce presence through modern s
 <tr>
 <td align="center" width="25%">
 
-### 01
+### 01 🔍
 
 **DISCOVER**
 
-Understand the business, goals, target audience and project requirements.
+Understand business goals, target audience and project requirements.
 
 </td>
 <td align="center" width="25%">
 
-### 02
+### 02 💡
 
 **PLAN & DESIGN**
 
-Develop the creative direction, structure and user experience.
+Develop creative direction, structure and user experience.
 
 </td>
 <td align="center" width="25%">
 
-### 03
+### 03 💻
 
 **BUILD & CREATE**
 
-Develop the website, design assets and digital content.
+Develop websites, design assets and digital content.
 
 </td>
 <td align="center" width="25%">
 
-### 04
+### 04 🚀
 
 **LAUNCH & GROW**
 
-Deliver the final project and support future digital development.
+Deliver the project and support digital development.
 
 </td>
 </tr>
@@ -426,13 +448,13 @@ Explore the portfolio to see projects, creative direction and digital experience
 
 <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=19&duration=2200&pause=700&color=42D9FF&center=true&vCenter=true&width=650&lines=Building+Projects;Learning+New+Technologies;Creating+Digital+Solutions;Growing+Through+Consistency"/>
 
-<br>
+<br/><br/>
 
 <img width="49%" src="https://github-readme-stats.vercel.app/api?username=SJDigitalGrowth&show_icons=true&theme=tokyonight&hide_border=true&bg_color=080D1B&title_color=42D9FF&icon_color=7B9FFF&text_color=DCE7FF&rank_icon=github"/>
 
 <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SJDigitalGrowth&layout=compact&theme=tokyonight&hide_border=true&bg_color=080D1B&title_color=42D9FF&text_color=DCE7FF"/>
 
-<br><br>
+<br/><br/>
 
 <img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=SJDigitalGrowth&theme=tokyonight&hide_border=true&background=080D1B&ring=42D9FF&fire=713BFF&currStreakLabel=42D9FF"/>
 
@@ -454,7 +476,7 @@ Explore the portfolio to see projects, creative direction and digital experience
 
 <div align="center">
 
-<img width="100%" src="https://raw.githubusercontent.com/SJDigitalGrowth/SJDigitalGrowth/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution snake animation"/>
+<img width="100%" src="https://raw.githubusercontent.com/SJDigitalGrowth/SJDigitalGrowth/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake Animation"/>
 
 </div>
 
@@ -464,7 +486,9 @@ Explore the portfolio to see projects, creative direction and digital experience
 
 <div align="center">
 
-### Follow Our Creative Journey
+<img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=19&pause=1000&color=42D9FF&center=true&vCenter=true&width=600&lines=Let's+Connect+And+Collaborate;Follow+Our+Creative+Journey;Let's+Build+Something+Amazing"/>
+
+<br/><br/>
 
 <a href="https://www.instagram.com/sjdigitalgrowth0/">
 <img src="https://img.shields.io/badge/INSTAGRAM-FOLLOW%20OUR%20PAGE-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
@@ -473,6 +497,8 @@ Explore the portfolio to see projects, creative direction and digital experience
 <a href="https://www.facebook.com/profile.php?id=61595379355069">
 <img src="https://img.shields.io/badge/FACEBOOK-FOLLOW%20OUR%20PAGE-1877F2?style=for-the-badge&logo=facebook&logoColor=white"/>
 </a>
+
+<br/><br/>
 
 <a href="https://wa.me/923188508615">
 <img src="https://img.shields.io/badge/WHATSAPP-CONTACT%20US-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/>
@@ -486,7 +512,7 @@ Explore the portfolio to see projects, creative direction and digital experience
 <img src="https://img.shields.io/badge/WEBSITE-VISIT%20PORTFOLIO-42D9FF?style=for-the-badge&logo=googlechrome&logoColor=white"/>
 </a>
 
-<br><br>
+<br/><br/>
 
 **Instagram:** [@sjdigitalgrowth0](https://www.instagram.com/sjdigitalgrowth0/)
 
@@ -514,7 +540,7 @@ Need a professional website, creative brand identity, AI-powered advertisement, 
 
 **Let's discuss your ideas and create something meaningful together.**
 
-<br>
+<br/>
 
 <a href="https://wa.me/923188508615?text=Assalam-o-Alaikum%2C%20I%20want%20to%20discuss%20a%20project%20with%20SJ%20Digital%20Growth.">
 <img src="https://img.shields.io/badge/START%20A%20PROJECT-WHATSAPP-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/>
@@ -524,7 +550,7 @@ Need a professional website, creative brand identity, AI-powered advertisement, 
 <img src="https://img.shields.io/badge/SEND%20AN%20EMAIL-LET'S%20CONNECT-42D9FF?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
-<br><br>
+<br/><br/>
 
 ### CREATIVITY. TECHNOLOGY. CONTINUOUS GROWTH.
 
@@ -534,10 +560,11 @@ Need a professional website, creative brand identity, AI-powered advertisement, 
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:713BFF,45:00CFFF,100:050816&height=140&section=footer&animation=twinkling"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:713BFF,45:00CFFF,100:050816&height=150&section=footer&animation=twinkling"/>
 
 **© SJ Digital Growth — Founded by M. Saddique**
 
 <sub>Creative Technology | Web Development | Branding | AI Advertising | E-commerce | Digital Growth</sub>
 
 </div>
+
