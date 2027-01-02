@@ -482,47 +482,151 @@ Explore the portfolio to see projects, creative direction and digital experience
 
 ---
 
-# 🌐 CONNECT WITH SJ DIGITAL GROWTH
+
+<!-- =====================================================
+     CONNECT WITH SJ DIGITAL GROWTH
+     PREMIUM ANIMATED CONTACT SECTION
+====================================================== -->
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=19&pause=1000&color=42D9FF&center=true&vCenter=true&width=600&lines=Let's+Connect+And+Collaborate;Follow+Our+Creative+Journey;Let's+Build+Something+Amazing"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,30:102C66,65:0759A8,100:713BFF&height=200&section=header&text=LET'S%20CONNECT&fontSize=42&fontColor=FFFFFF&fontAlignY=40&animation=twinkling&desc=CONNECT%20%E2%80%A2%20COLLABORATE%20%E2%80%A2%20CREATE&descAlignY=65&descSize=15"/>
+
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=22&duration=2200&pause=800&color=42D9FF&center=true&vCenter=true&width=800&lines=Let's+Connect+And+Collaborate;Have+An+Amazing+Project+Idea%3F;Let's+Turn+Your+Vision+Into+Reality;Follow+Our+Creative+Journey;Grow+Your+Digital+Brand+With+Us"/>
 
 <br/><br/>
+
+### 🌐 CONNECT WITH SJ DIGITAL GROWTH
+
+**Your Next Digital Project Starts With A Conversation.**
+
+We believe every great project begins with a great connection. Follow our journey, explore our creative work and connect with us for professional digital solutions.
+
+<br/>
+
+</div>
+
+---
+
+<div align="center">
+
+## ✦ FOLLOW OUR SOCIAL PLATFORMS
+
+<table>
+<tr>
+<td align="center" width="50%">
 
 <a href="https://www.instagram.com/sjdigitalgrowth0/">
-<img src="https://img.shields.io/badge/INSTAGRAM-FOLLOW%20OUR%20PAGE-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
+<img src="https://img.shields.io/badge/INSTAGRAM-FOLLOW%20OUR%20JOURNEY-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
 </a>
+
+<br/><br/>
+
+**Creative Designs & Visual Content**
+
+Explore our creative work, branding, promotional designs and digital updates.
+
+<br/>
+
+<a href="https://www.instagram.com/sjdigitalgrowth0/">
+Visit Instagram ↗
+</a>
+
+</td>
+
+<td align="center" width="50%">
 
 <a href="https://www.facebook.com/profile.php?id=61595379355069">
-<img src="https://img.shields.io/badge/FACEBOOK-FOLLOW%20OUR%20PAGE-1877F2?style=for-the-badge&logo=facebook&logoColor=white"/>
+<img src="https://img.shields.io/badge/FACEBOOK-CONNECT%20WITH%20US-1877F2?style=for-the-badge&logo=facebook&logoColor=white"/>
 </a>
 
 <br/><br/>
+
+**Updates & Digital Solutions**
+
+Stay connected with our services, projects and latest updates.
+
+<br/>
+
+<a href="https://www.facebook.com/profile.php?id=61595379355069">
+Visit Facebook ↗
+</a>
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+## ✦ DIRECT CONTACT
+
+<table>
+<tr>
+<td align="center" width="33%">
 
 <a href="https://wa.me/923188508615">
-<img src="https://img.shields.io/badge/WHATSAPP-CONTACT%20US-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/>
-</a>
-
-<a href="mailto:contactsadique2@gmail.com">
-<img src="https://img.shields.io/badge/EMAIL-SEND%20AN%20INQUIRY-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<a href="https://msaddique.vercel.app/">
-<img src="https://img.shields.io/badge/WEBSITE-VISIT%20PORTFOLIO-42D9FF?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+<img src="https://img.shields.io/badge/WHATSAPP-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/>
 </a>
 
 <br/><br/>
 
-**Instagram:** [@sjdigitalgrowth0](https://www.instagram.com/sjdigitalgrowth0/)
+**Let's Discuss Your Project**
 
-**Facebook:** [SJ Digital Growth](https://www.facebook.com/profile.php?id=61595379355069)
+Quick communication and project inquiries.
 
-**Portfolio:** [msaddique.vercel.app](https://msaddique.vercel.app/)
+</td>
 
-**Email:** [contactsadique2@gmail.com](mailto:contactsadique2@gmail.com)
+<td align="center" width="33%">
 
-**WhatsApp:** [+92 318 8508615](https://wa.me/923188508615)
+<a href="mailto:contactsadique2@gmail.com">
+<img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+**Professional Inquiries**
+
+Send your project details and requirements.
+
+</td>
+
+<td align="center" width="33%">
+
+<a href="https://msaddique.vercel.app/">
+<img src="https://img.shields.io/badge/PORTFOLIO-42D9FF?style=for-the-badge&logo=vercel&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+**Explore Our Work**
+
+Discover our portfolio and creative projects.
+
+</td>
+</tr>
+</table>
+
+</div>
+
+---
+
+<div align="center">
+
+## 💎 EXPLORE OUR DIGITAL WORLD
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:050816,35:123B8A,70:0759A8,100:713BFF&height=120&text=CREATIVITY%20MEETS%20TECHNOLOGY&fontSize=25&fontColor=FFFFFF&animation=twinkling"/>
+
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=19&duration=2500&pause=800&color=42D9FF&center=true&vCenter=true&width=750&lines=Web+Development+%26+Digital+Experiences;Creative+Design+%26+Branding;AI+Video+%26+Advertising;Shopify+%26+E-commerce;Digital+Marketing+%26+Brand+Growth"/>
+
+<br/><br/>
+
+<a href="https://msaddique.vercel.app/">
+<img src="https://img.shields.io/badge/EXPLORE%20OUR%20PORTFOLIO-VISIT%20WEBSITE-42D9FF?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+</a>
 
 </div>
 
@@ -532,27 +636,41 @@ Explore the portfolio to see projects, creative direction and digital experience
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:050816,35:123B8A,70:00CFFF,100:713BFF&height=180&text=YOUR%20VISION.%20OUR%20CREATIVITY.&fontSize=27&fontColor=FFFFFF&animation=twinkling"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:050816,25:102C66,55:0759A8,80:00CFFF,100:713BFF&height=200&text=YOUR%20VISION.&fontSize=38&fontColor=FFFFFF&fontAlignY=35&animation=twinkling&desc=OUR%20CREATIVITY.%20YOUR%20SUCCESS.&descAlignY=65&descSize=19"/>
 
-### Have a Project in Mind?
+<br/><br/>
 
-Need a professional website, creative brand identity, AI-powered advertisement, Shopify store or digital marketing solution?
+### Have A Project In Mind?
 
-**Let's discuss your ideas and create something meaningful together.**
+Whether you need a professional website, creative brand identity, AI-powered advertisement, Shopify store or digital marketing solution, we're ready to explore your ideas.
+
+**Let's transform your vision into a powerful digital experience.**
 
 <br/>
 
 <a href="https://wa.me/923188508615?text=Assalam-o-Alaikum%2C%20I%20want%20to%20discuss%20a%20project%20with%20SJ%20Digital%20Growth.">
-<img src="https://img.shields.io/badge/START%20A%20PROJECT-WHATSAPP-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/>
-</a>
-
-<a href="mailto:contactsadique2@gmail.com">
-<img src="https://img.shields.io/badge/SEND%20AN%20EMAIL-LET'S%20CONNECT-42D9FF?style=for-the-badge&logo=gmail&logoColor=white"/>
+<img src="https://img.shields.io/badge/START%20YOUR%20PROJECT-CHAT%20ON%20WHATSAPP-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/>
 </a>
 
 <br/><br/>
 
-### CREATIVITY. TECHNOLOGY. CONTINUOUS GROWTH.
+<a href="mailto:contactsadique2@gmail.com">
+<img src="https://img.shields.io/badge/EMAIL%20US-LET'S%20DISCUSS%20YOUR%20IDEA-42D9FF?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+<a href="https://msaddique.vercel.app/">
+<img src="https://img.shields.io/badge/DISCOVER%20OUR%20WORK-EXPLORE%20PORTFOLIO-713BFF?style=for-the-badge&logo=vercel&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=20&duration=2500&pause=1000&color=42D9FF&center=true&vCenter=true&width=750&lines=Think+Creative.;Build+Innovative.;Create+Impact.;Grow+Together."/>
+
+<br/>
+
+### ✦ CREATIVITY. TECHNOLOGY. CONTINUOUS GROWTH.
 
 </div>
 
@@ -560,11 +678,35 @@ Need a professional website, creative brand identity, AI-powered advertisement, 
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:713BFF,45:00CFFF,100:050816&height=150&section=footer&animation=twinkling"/>
+## 🌟 THANK YOU FOR VISITING
 
-**© SJ Digital Growth — Founded by M. Saddique**
+<img src="https://komarev.com/ghpvc/?username=SJDigitalGrowth&label=TOTAL%20PROFILE%20VISITORS&color=00CFFF&style=for-the-badge"/>
+
+<br/><br/>
+
+**Connect With Us**
+
+<a href="https://www.instagram.com/sjdigitalgrowth0/">Instagram</a>
+&nbsp; • &nbsp;
+<a href="https://www.facebook.com/profile.php?id=61595379355069">Facebook</a>
+&nbsp; • &nbsp;
+<a href="https://github.com/SJDigitalGrowth">GitHub</a>
+&nbsp; • &nbsp;
+<a href="https://msaddique.vercel.app/">Portfolio</a>
+
+<br/><br/>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:713BFF,30:0759A8,65:00CFFF,100:050816&height=170&section=footer&animation=twinkling"/>
+
+### **SJ DIGITAL GROWTH**
+
+**Founded by M. Saddique**
 
 <sub>Creative Technology | Web Development | Branding | AI Advertising | E-commerce | Digital Growth</sub>
+
+<br/>
+
+<sub>© 2027 SJ Digital Growth. All Rights Reserved.</sub>
 
 </div>
 
