@@ -397,7 +397,7 @@ Passionate about developing modern websites, designing professional brand identi
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=150&color=0:7655D9,40:1266B5,100:080F25&section=footer" width="100%"/M.Saddique>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=150&color=0:7655D9,40:1266B5,100:080F25&section=footer" width="100%"/>
 
 <sub>© SJ Digital Growth · Founded by M. Saddique · All Rights Reserved</sub>
 
