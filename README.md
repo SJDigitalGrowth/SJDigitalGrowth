@@ -1,41 +1,56 @@
 
+<!-- =====================================================
+     SJ DIGITAL GROWTH | PREMIUM GITHUB PROFILE
+     Personal Identity: M. Saddique
+     Brand: SJ Digital Growth
+====================================================== -->
+
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=240&text=M.%20SADDIQUE&fontSize=65&color=0:0F172A,50:2563EB,100:06B6D4&stroke=38BDF8&fontColor=FFFFFF&animation=fadeIn&desc=DEVELOPER%20%7C%20DESIGNER%20%7C%20DIGITAL%20CREATOR&descSize=16&descAlignY=70"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080D19,50:102B4C,100:00B8D9&height=220&section=header&text=M.%20Saddique&fontSize=58&fontColor=FFFFFF&fontAlignY=38&desc=WEB%20DEVELOPER%20%7C%20CREATIVE%20DESIGNER%20%7C%20AI%20VIDEO%20CREATOR&descSize=13&descAlignY=60&animation=fadeIn" width="100%" />
+
+<a href="https://github.com/SJDigitalGrowth">
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+Profile!;Building+Modern+Digital+Experiences;Creative+Design+%7C+Web+Development;Turning+Ideas+Into+Digital+Success" alt="Typing SVG" />
+</a>
 
 <br/>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=20&duration=2500&pause=900&color=0891B2&center=true&vCenter=true&width=700&lines=Frontend+Web+Developer;Creative+Graphic+Designer;AI+Video+Creator;Digital+Solutions+Specialist;Founder+of+SJ+Digital+Growth"/>
-
-<br/><br/>
-
-<a href="https://github.com/YOUR_USERNAME">
-<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&style=flat-square&color=0891B2&label=PROFILE+VIEWS"/>
+<a href="https://github.com/SJDigitalGrowth?tab=followers">
+<img src="https://img.shields.io/github/followers/SJDigitalGrowth?label=Followers&style=for-the-badge&color=0D1117&labelColor=075985" />
+</a>
+<a href="https://github.com/SJDigitalGrowth?tab=repositories">
+<img src="https://img.shields.io/badge/Repositories-Explore-0D1117?style=for-the-badge&logo=github&logoColor=00D9FF" />
+</a>
+<a href="https://github.com/SJDigitalGrowth">
+<img src="https://img.shields.io/badge/Brand-SJ%20Digital%20Growth-0D1117?style=for-the-badge&logo=vercel&logoColor=00D9FF" />
 </a>
 
 </div>
 
 ---
 
-<h2 align="center">ABOUT ME</h2>
+## 👨‍💻 ABOUT ME
 
-<img align="right" width="200" src="https://raw.githubusercontent.com/rajput2107/rajput2107/master/Assets/Developer.gif"/>
+<img align="right" width="185" src="https://raw.githubusercontent.com/rajput2107/rajput2107/master/Assets/Developer.gif" />
 
-I'm **M. Saddique**, a creative developer and digital professional from Pakistan.
+Hi! I'm **M. Saddique**, a creative developer and digital professional from Pakistan.
 
-I work at the intersection of technology, creativity and business, creating modern digital experiences that help brands build a stronger online presence.
+I love transforming ideas into modern websites, creative designs and engaging digital experiences.
 
-- Frontend Web Development
-- Creative Graphic Designing
-- AI Video Production
-- Modern UI/UX Experiences
-- Digital Business Solutions
+- 🌐 Frontend Web Development
+- 🎨 Professional Graphic Design
+- 🤖 AI Video Creation
+- 🛍️ E-commerce & Shopify Solutions
+- 📱 Digital Marketing & Meta Ads
+- 🚀 Building the SJ Digital Growth brand
 
-<br clear="both"/>
+**My Mission:** Create, Innovate and Build digital experiences that help businesses grow.
+
+<br clear="right"/>
 
 ---
 
-<h2 align="center">SJ DIGITAL GROWTH</h2>
+## 💎 SJ DIGITAL GROWTH
 
 <div align="center">
 
@@ -43,109 +58,124 @@ I work at the intersection of technology, creativity and business, creating mode
 
 </div>
 
-SJ Digital Growth is my digital solutions brand, helping businesses establish their online identity and grow through technology and creativity.
+**SJ Digital Growth** is my digital solutions brand, helping businesses establish their online identity and grow through technology and creativity.
 
-| Service | Expertise |
-|---|---|
-| Web Development | Modern professional websites |
-| Graphic Designing | Creative branding and graphics |
-| AI Video Production | Promotional AI videos |
-| Digital Marketing & Meta Ads | Business promotion and advertising |
-| Ecommerce Business | Online store solutions |
-
----
-
-<h2 align="center">TECHNOLOGIES & TOOLS</h2>
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=html,css,js,git,github,vscode,figma,ps&perline=8"/>
-
-</div>
-
-<div align="center">
-
-**Additional Expertise**
-
-UI/UX Design • Responsive Design • AI Video Creation • Branding • Digital Marketing • Ecommerce
-
-</div>
+| Service | What I Deliver |
+|:---|:---|
+| 🌐 Web Development | Modern & responsive websites |
+| 🎨 Graphic Design | Creative branding and graphics |
+| 🤖 AI Video Production | Professional AI-powered videos |
+| 📱 Digital Marketing | Business promotion & advertising |
+| 🛒 E-commerce | Online store solutions |
 
 ---
 
-<h2 align="center">MY GITHUB STATISTICS</h2>
+## 🛠️ TECHNOLOGIES & TOOLS
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=transparent&hide_border=true&title_color=0891B2&icon_color=0891B2&include_all_commits=true"/>
+### Development
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=transparent&hide_border=true&title_color=0891B2"/>
+<img src="https://skillicons.dev/icons?i=html,css,js,git,github,vscode" />
 
-<br/><br/>
+### Creative Design
 
-<img width="65%" src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=transparent&hide_border=true&ring=0891B2&fire=0891B2&currStreakLabel=0891B2"/>
+<img src="https://skillicons.dev/icons?i=figma,ps" />
 
 </div>
 
+**Other Expertise:** UI/UX Design • Responsive Design • AI Video Creation • Branding • Digital Marketing • E-commerce
+
 ---
 
-<h2 align="center">CONTRIBUTION ACTIVITY</h2>
+## 🚀 FEATURED WORK
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&bg_color=ffffff&color=334155&line=0891B2&point=06B6D4&area=true&hide_border=true&custom_title=MY%20DEVELOPMENT%20JOURNEY"/>
+<a href="https://github.com/SJDigitalGrowth?tab=repositories">
+<img src="https://img.shields.io/badge/Explore%20My%20Projects-00B8D9?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
 </div>
 
+Explore my GitHub repositories for web development, creative projects and digital solutions.
+
 ---
 
-<h2 align="center">CONTRIBUTION SNAKE</h2>
+## 📊 GITHUB STATISTICS
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Animated GitHub contribution snake"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=SJDigitalGrowth&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=00D9FF&text_color=C9D1D9&rank_icon=github" />
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SJDigitalGrowth&layout=compact&hide_border=true&bg_color=0D1117&title_color=00D9FF&text_color=C9D1D9" />
+
+<br/>
+
+<img width="70%" src="https://streak-stats.demolab.com?user=SJDigitalGrowth&theme=transparent&hide_border=true&ring=00D9FF&fire=00D9FF&currStreakLabel=00D9FF" />
 
 </div>
 
 ---
 
-<h2 align="center">LET'S CONNECT</h2>
+## 📈 CONTRIBUTION ACTIVITY
 
 <div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=SJDigitalGrowth&bg_color=0D1117&color=00D9FF&line=00B8D9&point=FFFFFF&area=true&hide_border=true" width="100%" />
+
+</div>
+
+---
+
+## 🐍 MY CONTRIBUTION SNAKE
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SJDigitalGrowth/SJDigitalGrowth/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SJDigitalGrowth/SJDigitalGrowth/output/github-contribution-grid-snake.svg" />
+  <img alt="SJDigitalGrowth GitHub Contribution Snake" src="https://raw.githubusercontent.com/SJDigitalGrowth/SJDigitalGrowth/output/github-contribution-grid-snake-dark.svg" width="100%" />
+</picture>
+
+</div>
+
+---
+
+## 🤝 LET'S CONNECT
+
+<div align="center">
+
+**Have a project or business idea? Let's build something amazing together!**
 
 <a href="mailto:contactsadique2@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+<img src="https://img.shields.io/badge/EMAIL-Contact%20Me-0D1117?style=for-the-badge&logo=gmail&logoColor=EA4335" />
 </a>
-
 <a href="https://wa.me/923188508615">
-<img src="https://img.shields.io/badge/WhatsApp-Let's%20Talk-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/>
+<img src="https://img.shields.io/badge/WHATSAPP-Chat%20Now-0D1117?style=for-the-badge&logo=whatsapp&logoColor=25D366" />
 </a>
-
-<a href="https://github.com/YOUR_USERNAME">
-<img src="https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github"/>
+<a href="https://github.com/SJDigitalGrowth">
+<img src="https://img.shields.io/badge/GITHUB-Follow%20Me-0D1117?style=for-the-badge&logo=github&logoColor=FFFFFF" />
 </a>
 
 <br/><br/>
 
-**Email:** contactsadique2@gmail.com
+📧 **Email:** contactsadique2@gmail.com
 
-**WhatsApp:** +92 318 8508615
+📱 **WhatsApp:** +92 318 8508615
 
-**Location:** Pakistan
+📍 **Location:** Pakistan
 
-</div>
-
----
-
-<div align="center">
+<br/>
 
 ### CREATE. INNOVATE. BUILD. GROW.
 
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=500&size=16&duration=3000&pause=1000&color=0891B2&center=true&vCenter=true&width=500&lines=Turning+Ideas+Into+Digital+Success;Thanks+For+Visiting+My+Profile!"/>
+**Thanks for visiting my profile!**
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:2563EB,100:0F172A&height=130&section=footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00B8D9,50:102B4C,100:080D19&height=120&section=footer" width="100%" />
 
 </div>
+
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/SJDigitalGrowth/SJDigitalGrowth/output/github-contribution-grid-snake-dark.svg" width="100%" />
